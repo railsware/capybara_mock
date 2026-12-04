@@ -4,7 +4,7 @@ source 'https://rubygems.org'
 
 gemspec
 
-gem 'rack', '2.2.25'
+gem 'rack', '2.2.26'
 
 gem 'capybara', '>= 3.35.0'
 gem 'cuprite', '>= 0.14.0'
